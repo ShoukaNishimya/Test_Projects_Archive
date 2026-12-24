@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1, "userId": 2,
+    "title": "Morning on the Great Wall",
+    "subtitle": "Mutianyu section",
+    "description": "We climbed the Great Wall at sunrise. Every watchtower of the Great Wall tells the history of a dynasty that defended it. The brick and stone of this ancient heritage are still strong after centuries.",
+    "publishTime": "2026-05-01 08:30:00",
+    "media": [ { "type": "video", "path": "media-files/videos/the_great_wall.mp4" } ]
+  },
+  {
+    "id": 2, "userId": 3,
+    "title": "Temple carvings",
+    "subtitle": "A guided tour",
+    "description": "Our guide explained every stone carving of the temple. The sculpture walls of this ancient temple show the culture and history of the people. A temple like this is a real heritage of architecture.",
+    "publishTime": "2026-05-01 10:15:00",
+    "media": [
+      { "type": "image", "path": "media-files/images/guide.jpg" },
+      { "type": "video", "path": "media-files/videos/temple_tour.mp4" }
+    ]
+  },
+  {
+    "id": 3, "userId": 4,
+    "title": "Mirror lake",
+    "subtitle": "Mountain reflections",
+    "description": "A quiet lake between the mountain peaks. The lake reflects every mountain and the snow on top. A perfect landscape for hiking and photo lovers.",
+    "publishTime": "2026-05-02 07:40:00",
+    "media": [
+      { "type": "image", "path": "media-files/images/nature_three.jpg" },
+      { "type": "video", "path": "media-files/videos/lake_panorama.mp4" },
+      { "type": "image", "path": "media-files/images/nature_two.jpg" }
+    ]
+  },
+  {
+    "id": 4, "userId": 5,
+    "title": "The Great Wall in four frames",
+    "subtitle": "From ridge to watchtower",
+    "description": "The Great Wall follows every mountain ridge. From the watchtower you can see the Great Wall disappear into the mountain haze. Ancient brick, ancient history, living heritage.",
+    "publishTime": "2026-05-02 16:20:00",
+    "media": [
+      { "type": "video", "path": "media-files/videos/the_great_wall.mp4" },
+      { "type": "image", "path": "media-files/images/great_wall_ridge.jpg" },
+      { "type": "image", "path": "media-files/images/great_wall_watchtower.jpg" },
+      { "type": "image", "path": "media-files/images/the_great_wall.jpg" }
+    ]
+  },
+  {
+    "id": 5, "userId": 2,
+    "title": "Ancient city painting",
+    "subtitle": "Museum visit",
+    "description": "This painting in the museum shows an ancient city with a palace, a river and a garden. The painting reminds me of imperial architecture from the Tang dynasty. Painting, culture and history in one view.",
+    "publishTime": "2026-05-03 11:05:00",
+    "media": [
+      { "type": "video", "path": "media-files/videos/ancient_city.mp4" },
+      { "type": "image", "path": "media-files/images/ancient.jpg" },
+      { "type": "image", "path": "media-files/images/explorer.jpg" },
+      { "type": "video", "path": "media-files/videos/lake_panorama.mp4" },
+      { "type": "image", "path": "media-files/images/nature_one.jpg" },
+      { "type": "image", "path": "media-files/images/nature_four.jpg" }
+    ]
+  },
+  {
+    "id": 6, "userId": 1,
+    "title": "Night sky over the snow",
+    "subtitle": "Milky way camp",
+    "description": "We camped in the snow under the milky way. The stars above the mountain village were so bright. Snow, stars and the milky way: a landscape I will never forget.",
+    "publishTime": "2026-05-03 22:45:00",
+    "media": [ { "type": "image", "path": "media-files/images/nature_two.jpg" } ]
+  },
+  {
+    "id": 7, "userId": 1,
+    "title": "Eclipse watcher",
+    "subtitle": "A lucky photo",
+    "description": "A total eclipse above the hill. The eclipse lasted only two minutes, the photo took two years of travel planning.",
+    "publishTime": "2026-05-04 09:10:00",
+    "media": [
+      { "type": "image", "path": "media-files/images/nature_one.jpg" },
+      { "type": "video", "path": "media-files/videos/lake_panorama.mp4" }
+    ]
+  },
+  {
+    "id": 8, "userId": 1,
+    "title": "China explorer tour",
+    "subtitle": "Our travel club",
+    "description": "Join the China explorer tour: the Great Wall, the Forbidden City, every temple and pagoda on the silk road. Heritage travel with a local guide.",
+    "publishTime": "2026-05-04 12:00:00",
+    "media": [
+      { "type": "video", "path": "media-files/videos/temple_tour.mp4" },
+      { "type": "image", "path": "media-files/images/explorer.jpg" },
+      { "type": "image", "path": "media-files/images/great_wall_ridge.jpg" }
+    ]
+  },
+  {
+    "id": 9, "userId": 3,
+    "title": "Savanna sunset",
+    "subtitle": "Wildlife trip",
+    "description": "Giraffes at sunset on the savanna. Wildlife and sunset colors make the savanna look like a painting.",
+    "publishTime": "2026-05-04 19:30:00",
+    "media": [ { "type": "image", "path": "media-files/images/nature_four.jpg" } ]
+  },
+  {
+    "id": 10, "userId": 4,
+    "title": "Imperial city panorama",
+    "subtitle": "Slow pan",
+    "description": "A slow pan across an imperial palace painting. The palace, the river and the pagoda are drawn in the style of an ancient dynasty.",
+    "publishTime": "2026-05-05 08:00:00",
+    "media": [ { "type": "video", "path": "media-files/videos/ancient_city.mp4" } ]
+  },
+  {
+    "id": 11, "userId": 5,
+    "title": "Watchtower details",
+    "subtitle": "Brick by brick",
+    "description": "Each watchtower of the Great Wall was built from brick and stone. The watchtower windows look over the mountain valley.",
+    "publishTime": "2026-05-05 14:25:00",
+    "media": [
+      { "type": "image", "path": "media-files/images/great_wall_watchtower.jpg" },
+      { "type": "image", "path": "media-files/images/the_great_wall.jpg" }
+    ]
+  },
+  {
+    "id": 12, "userId": 1,
+    "title": "Lake trail",
+    "subtitle": "Hiking day",
+    "description": "A hiking day around the lake. The mountain trail ends with a view on the lake and the snow peaks.",
+    "publishTime": "2026-05-06 10:40:00",
+    "media": [
+      { "type": "image", "path": "media-files/images/nature_three.jpg" },
+      { "type": "image", "path": "media-files/images/nature_two.jpg" },
+      { "type": "image", "path": "media-files/images/nature_one.jpg" },
+      { "type": "video", "path": "media-files/videos/lake_panorama.mp4" },
+      { "type": "image", "path": "media-files/images/nature_four.jpg" }
+    ]
+  }
+]

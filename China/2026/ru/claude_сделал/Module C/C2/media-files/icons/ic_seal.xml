@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Red seal stamp with two stylised glyphs -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="36dp" android:viewportWidth="24" android:viewportHeight="36">
+    <path android:fillColor="@color/seal_red" android:pathData="M2,1h20a1,1 0,0 1,1 1v32a1,1 0,0 1,-1 1h-20a1,1 0,0 1,-1 -1v-32a1,1 0,0 1,1 -1z"/>
+    <path android:strokeColor="#F6E9D8" android:strokeWidth="1.6" android:strokeLineCap="round"
+        android:pathData="M6,5h12M12,5v10M7,10h10M6,15h12M7,21h10M7,21v9M17,21v9M7,25.5h10M7,30h10"/>
+</vector>

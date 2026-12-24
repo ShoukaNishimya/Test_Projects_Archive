@@ -1,0 +1,9 @@
+
+six item categories:
+
+- Manufacturing and Engineering Technology
+- Information and Communication Technology
+- Construction and Building Technology
+- Transportation and Logistics
+- Creative Arts and Fashion
+- Social and Personal Services

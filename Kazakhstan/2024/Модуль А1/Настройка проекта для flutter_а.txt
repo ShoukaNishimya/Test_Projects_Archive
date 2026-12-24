@@ -1,0 +1,16 @@
+Не подключайте библиотеку hive_flutter. 
+Вместо неё нужно использовать стандартный hive, иначе ваш проект не сможет запуститься.
+
+Инициализация:
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final dir = await getApplicationDocumentsDirectory();
+  Hive.defaultDirectory = dir.path;
+
+  // ...
+}
+
+
+Чтобы прописать flutter pub get, пропиши в терминале вручную flutter pub get --offline
+
+

@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Confucius", "description": "Great philosopher and educator.", "category": "People", "image": "images/populars/confucius.jpg" },
+  { "id": 2, "name": "Zheng He", "description": "Ming dynasty admiral and explorer.", "category": "People", "image": "images/populars/zheng_he.jpg" },
+  { "id": 3, "name": "Leshan Giant Buddha", "description": "A monumental stone Buddha carved into a cliff face.", "category": "Artifacts", "image": "images/populars/leshan_buddha.jpg" },
+  { "id": 4, "name": "The Great Wall", "description": "A magnificent defensive project.", "category": "Places", "image": "images/populars/great_wall.jpg" }
+]

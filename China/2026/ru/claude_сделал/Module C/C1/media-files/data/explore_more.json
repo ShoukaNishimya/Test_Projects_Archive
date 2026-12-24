@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Products",
+    "subtitle": "Cultural and Creative Products",
+    "image": "images/explore/products.jpg"
+  },
+  {
+    "title": "Collections",
+    "subtitle": "More than 170,000 pieces(sets)",
+    "image": "images/explore/collections.jpg"
+  },
+  {
+    "title": "Shop",
+    "subtitle": "Museum Store and Gifts",
+    "image": "images/explore/shop.jpg"
+  },
+  {
+    "title": "Exhibitions",
+    "subtitle": "Special and Touring Exhibitions",
+    "image": "images/explore/exhibitions.jpg"
+  },
+  {
+    "title": "Experiences",
+    "subtitle": "Craft Workshops for Visitors",
+    "image": "images/explore/experiences.jpg"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  { "id": 1, "discoverId": 1, "userId": 1, "parentId": null, "content": "Amazing view! Which gate did you enter from?", "createTime": "2026-05-01 10:05:20" },
+  { "id": 2, "discoverId": 1, "userId": 2, "parentId": 1, "content": "From the Mutianyu cable car station.", "createTime": "2026-05-01 10:30:00" },
+  { "id": 3, "discoverId": 1, "userId": 3, "parentId": 2, "content": "The cable car is worth it, the stairs are steep.", "createTime": "2026-05-01 11:10:09" },
+  { "id": 4, "discoverId": 1, "userId": 4, "parentId": null, "content": "Sunrise on the wall is on my list now.", "createTime": "2026-05-01 18:16:01" },
+  { "id": 5, "discoverId": 2, "userId": 1, "parentId": null, "content": "The carvings are so detailed.", "createTime": "2026-05-01 12:00:00" },
+  { "id": 6, "discoverId": 2, "userId": 3, "parentId": 5, "content": "Every panel tells a different story.", "createTime": "2026-05-01 12:20:00" },
+  { "id": 7, "discoverId": 3, "userId": 2, "parentId": null, "content": "The water color is unreal.", "createTime": "2026-05-02 09:00:00" },
+  { "id": 8, "discoverId": 4, "userId": 1, "parentId": null, "content": "Great set of photos.", "createTime": "2026-05-02 17:00:00" },
+  { "id": 9, "discoverId": 4, "userId": 5, "parentId": 8, "content": "Thanks! The video is from the same day.", "createTime": "2026-05-02 17:30:00" },
+  { "id": 10, "discoverId": 5, "userId": 4, "parentId": null, "content": "Which museum is it?", "createTime": "2026-05-03 12:00:00" },
+  { "id": 11, "discoverId": 6, "userId": 2, "parentId": null, "content": "How cold was it at night?", "createTime": "2026-05-04 07:00:00" },
+  { "id": 12, "discoverId": 6, "userId": 1, "parentId": 11, "content": "About minus fifteen.", "createTime": "2026-05-04 08:00:00" },
+  { "id": 13, "discoverId": 8, "userId": 3, "parentId": null, "content": "When is the next tour?", "createTime": "2026-05-04 13:00:00" }
+]

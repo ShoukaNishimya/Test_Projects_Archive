@@ -1,0 +1,10 @@
+[
+  { "id": 1, "year": "c.2070 BC", "title": "Xia Dynasty Founded", "description": "China's first dynasty was established.", "image": "images/timeline/xia.jpg" },
+  { "id": 2, "year": "221 BC", "title": "Unification of Qin", "description": "Qin unified the six states and standardized writing and currency.", "image": "images/timeline/qin.jpg" },
+  { "id": 3, "year": "202 BC", "title": "Founding of Han", "description": "Liu Bang founded the Han Dynasty and opened a golden age.", "image": "images/timeline/han.jpg" },
+  { "id": 4, "year": "618 AD", "title": "Founding of Tang", "description": "A golden age of openness and prosperity in politics, economy, culture and international exchange.", "image": "images/timeline/tang.jpg" },
+  { "id": 5, "year": "960 AD", "title": "Founding of Song", "description": "The Song Dynasty ended the division of the Five Dynasties period.", "image": "images/timeline/song.jpg" },
+  { "id": 6, "year": "1271 AD", "title": "Founding of Yuan", "description": "Kublai Khan founded the Yuan Dynasty and unified China again.", "image": "images/timeline/yuan.jpg" },
+  { "id": 7, "year": "1368 AD", "title": "Founding of Ming", "description": "Zhu Yuanzhang established the Ming Dynasty after overthrowing the Yuan.", "image": "images/timeline/ming.jpg" },
+  { "id": 8, "year": "1644 AD", "title": "Founding of Qing", "description": "The Qing Dynasty became the last imperial dynasty of China.", "image": "images/timeline/qing.jpg" }
+]

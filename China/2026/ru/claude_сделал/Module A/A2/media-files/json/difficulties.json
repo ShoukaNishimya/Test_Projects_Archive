@@ -1,0 +1,69 @@
+[
+    {
+        "name": "Easy",
+        "days": 17,
+        "coins": 18,
+        "start_city": "Chang’an",
+        "destination_city": "Rome",
+        "initial_goods": [
+            {
+                "name": "Silk",
+                "image_url": "good_silk.png",
+                "count": 3
+            },
+            {
+                "name": "Tea",
+                "image_url": "good_tea.png",
+                "count": 2
+            }
+        ],
+        "target_goods": [
+            {
+                "name": "Silk",
+                "image_url": "good_silk.png",
+                "count": 2
+            },
+            {
+                "name": "Porcelain",
+                "image_url": "good_porcelain.png",
+                "count": 1
+            }
+        ],
+        "blocked_terrains": []
+    },
+    {
+        "name": "Hard",
+        "days": 12,
+        "coins": 8,
+        "start_city": "Chang’an",
+        "destination_city": "Rome",
+        "initial_goods": [
+            {
+                "name": "Silk",
+                "image_url": "good_silk.png",
+                "count": 3
+            },
+            {
+                "name": "Tea",
+                "image_url": "good_tea.png",
+                "count": 1
+            }
+        ],
+        "target_goods": [
+            {
+                "name": "Silk",
+                "image_url": "good_silk.png",
+                "count": 2
+            },
+            {
+                "name": "Porcelain",
+                "image_url": "good_porcelain.png",
+                "count": 1
+            }
+        ],
+        "blocked_terrains": [
+            "Mountain",
+            "Sea"
+        ]
+    }
+]

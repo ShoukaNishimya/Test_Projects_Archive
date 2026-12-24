@@ -1,0 +1,19 @@
+{
+  "id": 8,
+  "name": "Tang Dynasty",
+  "startDate": "618",
+  "endDate": "907 AD",
+  "description": "A golden age of openness and prosperity in politics, economy, culture and international exchange.",
+  "background": "images/detail/tang_bg.jpg",
+  "keyEvents": [
+    { "time": "618 AD", "description": "Li Yuan established the Tang Dynasty." },
+    { "time": "627 AD", "description": "The Xuanwu Gate Incident." },
+    { "time": "705 AD", "description": "The Tang Dynasty was restored." },
+    { "time": "713–741 AD", "description": "Reign of Emperor Xuanzong, the Kaiyuan era of prosperity." },
+    { "time": "755–763 AD", "description": "An Lushan Rebellion." }
+  ],
+  "highlight": {
+    "title": "The Zhenguan Reign",
+    "image": "images/detail/zhenguan.jpg"
+  }
+}

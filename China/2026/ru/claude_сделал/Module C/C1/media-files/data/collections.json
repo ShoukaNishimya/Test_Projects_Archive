@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Northern Wei Buddha Face",
+    "description": "This is a fragmentary clay sculpture of a Buddha's face from the Northern Wei Dynasty. The piece is missing the eyes, forehead, and parts of the cheeks, yet the remaining features are remarkably serene.",
+    "image": "images/relics/northern_wei_buddha_face.webp"
+  },
+  {
+    "name": "Buddha Maitreya",
+    "description": "A gilt-bronze figure of Maitreya, the Buddha of the future. Commissioned in the Northern Wei Dynasty, it shows how Buddhist imagery was adapted to Chinese taste.",
+    "image": "images/relics/buddha_maitreya.webp"
+  },
+  {
+    "name": "Stele with Buddha Maitreya",
+    "description": "A limestone Buddhist stele carved in the late Northern Wei period. Its layered relief reflects the flourishing of stone sculpture and devotion in northern China.",
+    "image": "images/relics/stele_buddha_maitreya.webp"
+  },
+  {
+    "name": "Standing Buddha",
+    "description": "A gilt-bronze standing Buddha with an upright posture and softly incised drapery, characteristic of early Chinese Buddhist sculpture.",
+    "image": "images/relics/standing_buddha_northern_wei.webp"
+  },
+  {
+    "name": "Seated Buddha",
+    "description": "A compact seated Buddha made for personal devotion. Portable images like this one helped Buddhist art travel across the Northern Wei territory.",
+    "image": "images/relics/seated_buddha_northern_wei.webp"
+  }
+]

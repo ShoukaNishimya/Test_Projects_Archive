@@ -1,0 +1,332 @@
+[
+    {
+        "q": 0,
+        "r": 0,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 1,
+        "r": 0,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 2,
+        "r": 0,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 3,
+        "r": 0,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 4,
+        "r": 0,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 5,
+        "r": 0,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 6,
+        "r": 0,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 7,
+        "r": 0,
+        "terrain": "Sea",
+        "image_url": "terrain_sea.png",
+        "city": null
+    },
+    {
+        "q": 8,
+        "r": 0,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 0,
+        "r": 1,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 1,
+        "r": 1,
+        "terrain": "Sea",
+        "image_url": "terrain_sea.png",
+        "city": null
+    },
+    {
+        "q": 2,
+        "r": 1,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 3,
+        "r": 1,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 4,
+        "r": 1,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 5,
+        "r": 1,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 6,
+        "r": 1,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 7,
+        "r": 1,
+        "terrain": "Sea",
+        "image_url": "terrain_sea.png",
+        "city": null
+    },
+    {
+        "q": 8,
+        "r": 1,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 0,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": {
+            "name": "Chang’an",
+            "image_url": "city_changan.png"
+        }
+    },
+    {
+        "q": 1,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 2,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": {
+            "name": "Dunhuang",
+            "image_url": "city_dunhuang.png"
+        }
+    },
+    {
+        "q": 3,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 4,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": {
+            "name": "Samarkand",
+            "image_url": "city_samarkand.png"
+        }
+    },
+    {
+        "q": 5,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 6,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": {
+            "name": "Constantinople",
+            "image_url": "city_constantinople.png"
+        }
+    },
+    {
+        "q": 7,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 8,
+        "r": 2,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": {
+            "name": "Rome",
+            "image_url": "city_rome.png"
+        }
+    },
+    {
+        "q": 0,
+        "r": 3,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 1,
+        "r": 3,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 2,
+        "r": 3,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 3,
+        "r": 3,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 4,
+        "r": 3,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 5,
+        "r": 3,
+        "terrain": "Sea",
+        "image_url": "terrain_sea.png",
+        "city": null
+    },
+    {
+        "q": 6,
+        "r": 3,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 7,
+        "r": 3,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 8,
+        "r": 3,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 0,
+        "r": 4,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 1,
+        "r": 4,
+        "terrain": "Sea",
+        "image_url": "terrain_sea.png",
+        "city": null
+    },
+    {
+        "q": 2,
+        "r": 4,
+        "terrain": "Sea",
+        "image_url": "terrain_sea.png",
+        "city": null
+    },
+    {
+        "q": 3,
+        "r": 4,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 4,
+        "r": 4,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 5,
+        "r": 4,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 6,
+        "r": 4,
+        "terrain": "Mountain",
+        "image_url": "terrain_mountain.png",
+        "city": null
+    },
+    {
+        "q": 7,
+        "r": 4,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    },
+    {
+        "q": 8,
+        "r": 4,
+        "terrain": "Plain",
+        "image_url": "terrain_plain.png",
+        "city": null
+    }
+]

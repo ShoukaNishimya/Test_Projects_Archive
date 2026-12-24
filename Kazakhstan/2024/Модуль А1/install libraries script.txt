@@ -1,0 +1,1 @@
+flutter pub global activate hive && flutter pub global activate dio && flutter pub global activate permission_handler && flutter pub global activate path_provider && flutter pub global activate isar_flutter_libs && flutter pub global activate cupertino_icons && flutter pub global activate flutter_lints 

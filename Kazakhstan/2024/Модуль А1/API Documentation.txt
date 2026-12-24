@@ -1,0 +1,57 @@
+Register the user.
+[POST] http://10.101.0.73:53000/register
+
+Body raw (json)
+{
+    "login": "login",
+    "mail": "example@gmail.com",
+    "password": "password123"
+}
+
+
+
+
+
+Login authentication of user
+[POST] http://10.101.0.73:53000/login
+
+Body raw (json)
+{
+    "mail": "example@gmail.com",
+    "password": "password123"
+}
+
+
+
+
+
+[GET] http://10.101.0.73:53000/products
+Gets the information about the products list.
+
+Authorization: Bearer Token
+Example response:
+[
+    {
+        "name": "Product 1",
+        "description": "Description of Product 1",
+        "images": [
+            "https://example.com/product1_image1.jpg",
+            "https://example.com/product1_image2.jpg"
+        ]
+    },
+    {
+        "name": "Product 2",
+        "description": "Description of Product 2",
+        "images": [
+            "https://example.com/product2_image1.jpg"
+        ]
+    },
+    {
+        "name": "Product 3",
+        "description": "Description of Product 3",
+        "images": [
+            "https://example.com/product3_image1.jpg",
+            "https://example.com/product3_image2.jpg"
+        ]
+    }
+]

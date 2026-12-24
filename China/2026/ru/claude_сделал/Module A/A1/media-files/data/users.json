@@ -1,0 +1,7 @@
+[
+  { "id": 1, "username": "user1", "email": "user1@heritagespot.cn", "password": "123456", "nickname": "User1", "avatar": "" },
+  { "id": 2, "username": "user2", "email": "user2@heritagespot.cn", "password": "123456", "nickname": "User2", "avatar": "" },
+  { "id": 3, "username": "user3", "email": "user3@heritagespot.cn", "password": "123456", "nickname": "User3", "avatar": "" },
+  { "id": 4, "username": "user4", "email": "user4@heritagespot.cn", "password": "123456", "nickname": "User4", "avatar": "" },
+  { "id": 5, "username": "user5", "email": "user5@heritagespot.cn", "password": "123456", "nickname": "User5", "avatar": "" }
+]

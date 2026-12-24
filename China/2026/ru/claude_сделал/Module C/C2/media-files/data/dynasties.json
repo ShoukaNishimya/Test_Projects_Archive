@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Xia", "startDate": "c.2070", "endDate": "c.1600 BC", "image": "images/dynasties/xia.jpg" },
+  { "id": 2, "name": "Shang", "startDate": "c.1600", "endDate": "1046 BC", "image": "images/dynasties/shang.jpg" },
+  { "id": 3, "name": "Zhou", "startDate": "1046", "endDate": "256 BC", "image": "images/dynasties/zhou.jpg" },
+  { "id": 4, "name": "Qin", "startDate": "221", "endDate": "207 BC", "image": "images/dynasties/qin.jpg" },
+  { "id": 5, "name": "Han", "startDate": "202 BC", "endDate": "220 AD", "image": "images/dynasties/han.jpg" },
+  { "id": 6, "name": "Jin", "startDate": "266", "endDate": "420 AD", "image": "images/dynasties/jin.jpg" },
+  { "id": 7, "name": "Sui", "startDate": "581", "endDate": "618 AD", "image": "images/dynasties/sui.jpg" },
+  { "id": 8, "name": "Tang", "startDate": "618", "endDate": "907 AD", "image": "images/dynasties/tang.jpg" },
+  { "id": 9, "name": "Song", "startDate": "960", "endDate": "1279 AD", "image": "images/dynasties/song.jpg" },
+  { "id": 10, "name": "Yuan", "startDate": "1271", "endDate": "1368 AD", "image": "images/dynasties/yuan.jpg" },
+  { "id": 11, "name": "Ming", "startDate": "1368", "endDate": "1644 AD", "image": "images/dynasties/ming.jpg" },
+  { "id": 12, "name": "Qing", "startDate": "1644", "endDate": "1912 AD", "image": "images/dynasties/qing.jpg" }
+]
